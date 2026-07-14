@@ -1,0 +1,19 @@
+spring:
+    application:
+#        ???? Course-Springboot
+        name: Course-Springboot
+
+    datasource:
+        #????????
+#        ???? course-springboot
+        url: jdbc:mysql://localhost:3306/course-springboot
+        driver-class-name: com.mysql.cj.jdbc.Driver
+        username: root
+        password: root123
+
+#Mybatis?????
+mybatis:
+    configuration:
+        log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+        #??? ?????? ???
+        map-underscore-to-camel-case: true
